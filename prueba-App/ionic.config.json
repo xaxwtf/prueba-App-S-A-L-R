@@ -1,0 +1,7 @@
+{
+  "name": "prueba-App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

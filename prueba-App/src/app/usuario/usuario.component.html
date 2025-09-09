@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+    <ion-toolbar>
+      <ion-title>
+        Blank
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content [fullscreen]="true">
+    <div class="wrapper fadeInDown">
+      <div id="formContent">
+        <!-- Tabs Titles -->
+        <h2 class="active"> Perfil </h2>
+        <!-- Login Form -->
+        <form [formGroup]="unUsuario" (ngSubmit)="cerrarSesion()">
+            <div class="campo">
+                <h3> Nombre </h3>
+                <input   type="text"  class="fadeIn second"  formControlName='nombres'> 
+            </div>
+            <div class="campo">
+                <h3> Apellido </h3>
+                <input   type="text"  class="fadeIn second"  formControlName='apellidos'>
+            </div>
+            <div class="campo">
+                <h3> Correo Electronico</h3>
+                <input  type="text"  class="fadeIn second"  formControlName='mail'>
+                
+            </div>
+            <div class="campo">
+              <input type="submit"  class="fadeIn fourth" value="Cerrar Sesión" >
+            </div>
+            
+            
+        </form>
+    
+        <!-- Remind Passowrd -->
+        <div id="formFooter">
+          
+        </div>
+    
+      </div>
+    </div>
+  </ion-content>
+  
